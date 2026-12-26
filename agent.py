@@ -136,6 +136,9 @@ class Scout:
             raise RuntimeError(f"no settlement tx hash in payment result: {json.dumps(paid)[:400]}")
         log("data", f"{token_data.get('symbol', token)} priceUSD={token_data.get('priceUSD')} "
                     f"decimals={token_data.get('decimals')} address={token_data.get('address')}")
+        if token_data.get("volumeUSD24H"):
+            log("data", f"24h volume ${float(token_data['volumeUSD24H']):,.0f}  "
+                        f"market cap ${float(token_data.get('marketCapUSD') or 0):,.0f}")
         log("proof", f"payment tx {tx_hash}")
         log("proof", BASESCAN_TX.format(tx=tx_hash))
 
