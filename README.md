@@ -10,6 +10,15 @@ deterministic safety rule and writes a JSON report with the BaseScan proof.
 No API keys are handled by this program. The official `vapi` CLI keeps the
 agent wallet in its own vault and enforces per-call / per-day spending caps.
 
+## Proof
+
+- **Demo video (68s, live end-to-end):** [`examples/demo.mp4`](examples/demo.mp4)
+- **Base mainnet x402 payment tx (USDC run in the demo):**
+  https://basescan.org/tx/0x70bca8a80d114365ab1a22e418979444c30ad066f281cb485b2b00f5d55d8e7e
+- **Second live run (WETH) tx:**
+  https://basescan.org/tx/0x6921458718cd663f225d74af85c8c383932b2cae548eae0089a6b4768ce7f7a5
+- **Sample report from the demo run:** [`examples/sample-report.json`](examples/sample-report.json)
+
 ## How it works
 
 ```
